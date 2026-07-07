@@ -1,0 +1,11 @@
+# Local SQLite database
+grocery_optimization.db
+
+# macOS files
+.DS_Store
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
